@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Manufacturing Line",
+  "description": "Modern Manufacturing Analytics and Batch Management Dashboard with AI Insights",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
